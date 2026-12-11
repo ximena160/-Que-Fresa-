@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Opiniones | ¡Qué Fresa!</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/estilos.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: rgb(251, 233, 211);
+        }
+
+        .opiniones-portada {
+            text-align: center;
+            padding: 55px 20px 35px;
+        }
+
+        
+
+        .opiniones-portada p {
+            color:aliceblue;
+            font-size: 17px;
+        }
+
+        .resumen-opiniones {
+            background-color: white;
+            border-radius: 18px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+        }
+
+        .resumen-opiniones h2 {
+            color: #333;
+            font-size: 23px;
+            font-weight: bold;
+        }
+
+        .estrellas {
+            color: #e6a400;
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .contenedor-opiniones {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .tarjeta-opinion {
+            background-color: white;
+            border-radius: 18px;
+            padding: 25px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+            transition: transform 0.2s;
+        }
+
+        .tarjeta-opinion:hover {
+            transform: translateY(-4px);
+        }
+
+        .perfil-cliente {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .inicial-cliente {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            background-color: #f8d5e8;
+            color: rgb(193, 31, 128);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .nombre-cliente {
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+
+        .fecha-opinion {
+            color: #888;
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .comentario-cliente {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-top: 15px;
+        }
+
+        .calificaciones {
+            border-top: 1px solid #eee;
+            margin-top: 18px;
+            padding-top: 15px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .calificacion-item {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .calificacion-item strong {
+            color: #333;
+        }
+
+        .mensaje-carga {
+            text-align: center;
+            padding: 35px;
+            color: #777;
+            grid-column: 1 / -1;
+        }
+
+        .boton-encuesta {
+            display: inline-block;
+            background-color: rgb(193, 31, 128);
+            color: white;
+            text-decoration: none;
+            padding: 13px 25px;
+            border-radius: 25px;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .boton-encuesta:hover {
+            background-color: #a51b6c;
+            color: white;
+        }
+
+        .seccion-final {
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        .seccion-final h2 {
+            color: rgb(193, 31, 128);
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+
+            .contenedor-opiniones {
+                grid-template-columns: 1fr;
+            }
+
+            .opiniones-portada h1 {
+                font-size: 29px;
+            }
+
+            .tarjeta-opinion {
+                padding: 20px;
+            }
+
+        }
+
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENÚ DE NAVEGACIÓN -->
+
+    <nav class="navbar navbar-expand-lg navbar-quefresa">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="imagenes/logo.png" alt="Logo ¡Qué Fresa!" width="82">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">Menú</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="carrito.html">
+                            Carrito
+                            <span id="contador-carrito">0</span>
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="opiniones.html">Opiniones</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link nav-link-contacto" href="contacto.html">
+                            Contáctanos
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+    <!-- PORTADA -->
+
+    <header class="opiniones-portada">
+
+        <h1>Lo que dicen nuestros clientes</h1>
+
+        <p>
+            Nos encanta saber qué piensas de nuestras fresas.
+            ¡Gracias por compartir tu experiencia!
+        </p>
+
+    </header>
+
+
+    <!-- CONTENIDO DE OPINIONES -->
+
+    <main class="container pb-5">
+
+        <section class="resumen-opiniones">
+
+            <h2>Experiencias de ¡Qué Fresa!</h2>
+
+            <p class="mb-2">
+                Las opiniones de nuestros clientes nos ayudan a seguir mejorando.
+            </p>
+
+            <div class="estrellas" id="promedio-estrellas">
+                ★★★★★
+            </div>
+
+            <p class="mb-0" id="total-opiniones">
+                Cargando opiniones...
+            </p>
+
+        </section>
+
+
+        <section>
+
+            <div id="contenedor-opiniones" class="contenedor-opiniones">
+
+                <p class="mensaje-carga">
+                    Estamos cargando las opiniones de nuestros clientes...
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="seccion-final">
+
+            <h2>¿Ya probaste nuestras fresas?</h2>
+
+            <p>
+                Nos gustaría conocer tu opinión y saber cómo fue tu experiencia.
+            </p>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSdhJgOHMt1nJocuk7MIYkr-HWZjY0MGzvuLDRqmo5gqNwlQdA/viewform?usp=header"
+                target="_blank"
+                class="boton-encuesta">
+
+                Dejar mi opinión
+
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="text-center py-4">
+
+        <p class="mb-0">
+            © 2026 ¡Qué Fresa! Mucho más que un antojo.
+        </p>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="JS/app.js"></script>
+
+
+    <!-- CONEXIÓN CON GOOGLE SHEETS -->
+
+    <script>
+
+        window.google = window.google || {};
+        window.google.visualization = window.google.visualization || {};
+        window.google.visualization.Query = window.google.visualization.Query || {};
+
+        window.google.visualization.Query.setResponse = function(respuesta) {
+
+            const contenedor = document.getElementById("contenedor-opiniones");
+            const promedio = document.getElementById("promedio-estrellas");
+            const total = document.getElementById("total-opiniones");
+
+            contenedor.innerHTML = "";
+
+            if (!respuesta.table || !respuesta.table.rows) {
+
+                contenedor.innerHTML =
+                    "<p class='mensaje-carga'>No se pudieron cargar las opiniones.</p>";
+
+                return;
+
+            }
+
+            const filas = respuesta.table.rows;
+
+            let cantidad = 0;
+            let sumaGeneral = 0;
+
+            for (let i = 0; i < filas.length; i++) {
+
+                const datos = filas[i].c;
+
+                if (!datos) {
+                    continue;
+                }
+
+                // INFORMACIÓN DE LA OPINIÓN
+
+                const fecha = datos[0]
+                    ? (datos[0].f || datos[0].v)
+                    : "";
+
+                const calidad = datos[1] ? Number(datos[1].v) : 0;
+                const sabor = datos[2] ? Number(datos[2].v) : 0;
+                const limpieza = datos[3] ? Number(datos[3].v) : 0;
+                const entrega = datos[4] ? Number(datos[4].v) : 0;
+                const recomendacion = datos[5] ? Number(datos[5].v) : 0;
+
+                const comentario = datos[6] ? datos[6].v : "";
+
+                const nombreCliente = datos[7] && datos[7].v
+                    ? datos[7].v
+                    : "Cliente";
+
+                if (!comentario) {
+                    continue;
+                }
+
+                // CALIFICACIÓN PROMEDIO
+
+                const calificacion =
+                    (calidad + sabor + limpieza + entrega + recomendacion) / 5;
+
+                sumaGeneral += calificacion;
+                cantidad++;
+
+                // CREAR TARJETA
+
+                const tarjeta = document.createElement("article");
+                tarjeta.className = "tarjeta-opinion";
+
+                const estrellas =
+                    "★".repeat(Math.max(0, Math.min(5, Math.round(calificacion)))) +
+                    "☆".repeat(5 - Math.max(0, Math.min(5, Math.round(calificacion))));
+
+                // PERFIL DEL CLIENTE
+
+                const perfil = document.createElement("div");
+                perfil.className = "perfil-cliente";
+
+                const inicial = document.createElement("div");
+                inicial.className = "inicial-cliente";
+
+                inicial.textContent = nombreCliente.trim().charAt(0).toUpperCase();
+
+                const informacion = document.createElement("div");
+
+                const nombre = document.createElement("p");
+                nombre.className = "nombre-cliente";
+                nombre.textContent = nombreCliente;
+
+                const fechaTexto = document.createElement("p");
+                fechaTexto.className = "fecha-opinion";
+                fechaTexto.textContent = fecha;
+
+                informacion.appendChild(nombre);
+                informacion.appendChild(fechaTexto);
+
+                perfil.appendChild(inicial);
+                perfil.appendChild(informacion);
+
+                // ESTRELLAS
+
+                const calificacionEstrellas = document.createElement("div");
+                calificacionEstrellas.className = "estrellas";
+                calificacionEstrellas.textContent = estrellas;
+
+                // COMENTARIO
+
+                const comentarioTexto = document.createElement("p");
+                comentarioTexto.className = "comentario-cliente";
+                comentarioTexto.textContent = "“" + comentario + "”";
+
+                // CALIFICACIONES
+
+                const detalles = document.createElement("div");
+                detalles.className = "calificaciones";
+
+                detalles.innerHTML = `
+                    <div class="calificacion-item">
+                        Calidad: <strong>${calidad}/5</strong>
+                    </div>
+
+                    <div class="calificacion-item">
+                        Sabor: <strong>${sabor}/5</strong>
+                    </div>
+
+                    <div class="calificacion-item">
+                        Limpieza y empaque: <strong>${limpieza}/5</strong>
+                    </div>
+
+                    <div class="calificacion-item">
+                        Entrega: <strong>${entrega}/5</strong>
+                    </div>
+
+                    <div class="calificacion-item">
+                        Recomendación: <strong>${recomendacion}/5</strong>
+                    </div>
+                `;
+
+                tarjeta.appendChild(perfil);
+                tarjeta.appendChild(calificacionEstrellas);
+                tarjeta.appendChild(comentarioTexto);
+                tarjeta.appendChild(detalles);
+
+                contenedor.appendChild(tarjeta);
+
+            }
+
+            // PROMEDIO GENERAL
+
+            if (cantidad === 0) {
+
+                contenedor.innerHTML =
+                    "<p class='mensaje-carga'>Todavía no hay opiniones. ¡Sé el primero en compartir tu experiencia!</p>";
+
+                promedio.textContent = "Aún sin calificaciones";
+                total.textContent = "0 opiniones";
+
+                return;
+
+            }
+
+            const promedioFinal = sumaGeneral / cantidad;
+
+            promedio.textContent =
+                "★".repeat(Math.round(promedioFinal)) +
+                "☆".repeat(5 - Math.round(promedioFinal)) +
+                " " + promedioFinal.toFixed(1) + " de 5";
+
+            total.textContent = cantidad +
+                (cantidad === 1
+                    ? " opinión de un cliente"
+                    : " opiniones de nuestros clientes");
+
+        };
+
+
+        // LEER LAS RESPUESTAS DE GOOGLE SHEETS
+
+        const hoja = document.createElement("script");
+
+        hoja.src =
+            "https://docs.google.com/spreadsheets/d/1qPgzaIwqX-G869VXyqhXJM6_aTtkmhpjn8JCgJkF85I/gviz/tq?tqx=out:json";
+
+        hoja.onerror = function() {
+
+            document.getElementById("contenedor-opiniones").innerHTML =
+                "<p class='mensaje-carga'>No pudimos cargar las opiniones. Revisa que tu hoja permita el acceso a cualquier persona con el enlace.</p>";
+
+        };
+
+        document.body.appendChild(hoja);
+
+    </script>
+
+</body>
+
+</html>

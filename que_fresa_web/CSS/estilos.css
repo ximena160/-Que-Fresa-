@@ -1,0 +1,352 @@
+h1 {
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+
+/* ESTILOS GENERALES */
+body {
+    font-family: 'Lato', sans-serif;
+    background-color: rgb(250, 241, 232);
+    color: rgb(0, 0, 0);
+    margin: 0;
+    padding: 0;
+}
+
+/* ENCABEZADO */
+header {
+    background-color: rgb(208, 47, 143);
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.navbar-quefresa {
+    background-color: rgb(250, 241, 232);
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(193, 31, 128, 0.12);
+    box-shadow: 0 4px 16px rgba(90, 45, 65, 0.06);
+}
+
+.navbar-quefresa .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+}
+
+.navbar-quefresa .navbar-logo {
+    display: flex;
+    align-items: center;
+}
+
+.navbar-quefresa .navbar-logo img {
+    width: 78px;
+    height: 78px;
+    object-fit: contain;
+}
+
+.navbar-quefresa .navbar-collapse {
+    flex-grow: 0;
+}
+
+.navbar-quefresa .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar-quefresa .nav-link {
+    color: rgb(112, 55, 83);
+    font-size: 16px;
+    font-weight: 700;
+    padding: 10px 16px !important;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.navbar-quefresa .nav-link:hover {
+    color: rgb(193, 31, 128);
+    background-color: rgba(222, 48, 152, 0.09);
+}
+
+.navbar-quefresa .nav-link-contacto {
+    color: white;
+    background-color: rgb(208, 47, 143);
+    padding: 11px 22px !important;
+}
+
+.navbar-quefresa .nav-link-contacto:hover {
+    color: white;
+    background-color: rgb(150, 20, 95);
+}
+
+.navbar-quefresa .navbar-toggler {
+    border: 1px solid rgba(193, 31, 128, 0.35);
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+/* INICIO: IMAGEN A LA IZQUIERDA Y TEXTO A LA DERECHA */
+#inicio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+}
+
+.inicio-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.inicio-imagen img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 15px;
+}
+
+.inicio-texto {
+    flex: 1;
+    text-align: left;
+}
+
+.inicio-texto h2 {
+    color: rgb(193, 31, 128);
+    font-size: 32px;
+}
+
+.inicio-texto h3 {
+    color: rgb(150, 20, 95);
+    font-size: 21px;
+}
+
+.inicio-texto p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* SECCIONES */
+main {
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: rgb(193, 31, 128);
+    font-size: 28px;
+}
+
+h3 {
+    color: rgb(150, 20, 95);
+    font-size: 21px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+}
+a {
+    background-color: rgb(193, 31, 128);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+/* IMÁGENES */
+img {
+    border-radius: 12px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* TABLA DE PRODUCTOS */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border: 2px solid white;
+    margin: bottom 25px;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: rgb(221, 81, 165);
+    color: white;
+}
+
+/* TARJETAS DE PRODUCTOS */
+.card {
+    border: 1px solid rgba(193, 31, 128, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 10px auto;
+}
+
+.card img {
+    border-radius: 0;
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.card-body {
+    text-align: center;
+}
+.card-title {
+    color: rgb(150, 20, 95);
+}
+
+/* FORMULARIO */
+form {
+    background-color: rgb(247, 241, 233);
+    padding: 20px;
+    border-radius: 12px;
+}
+
+fieldset {
+    border: 2px solid rgb(193, 31, 128);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+legend {
+    color: rgb(193, 31, 128);
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    margin: 10px;
+}
+
+/* BOTONES */
+button {
+    background-color: rgb(193, 31, 128);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: rgb(150, 20, 95);
+}
+
+/* CARRITO */
+aside {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 25px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: rgb(193, 31, 128);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ADAPTACIÓN PARA CELULARES */
+@media (max-width: 991.98px) {
+    .navbar-quefresa .container {
+        justify-content: space-between;
+        gap: 10px;
+    }
+
+    .navbar-quefresa .navbar-collapse {
+        flex-grow: 1;
+    }
+
+    .navbar-quefresa .navbar-nav {
+        align-items: center;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 768px) {
+    #inicio {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .inicio-texto {
+        text-align: center;
+    }
+
+    .inicio-imagen img {
+        max-width: 100%;
+    }
+}
+/* Ajustes para celulares */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .container {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .row {
+        margin: 0;
+    }
+
+    .card {
+        margin-bottom: 20px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
