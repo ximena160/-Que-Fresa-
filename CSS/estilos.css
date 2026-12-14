@@ -350,3 +350,97 @@ footer {
         width: 100%;
     }
 }
+/* MEJORAS PARA CELULARES */
+@media (max-width: 768px) {
+
+    /* Evitar que la página se salga de la pantalla */
+    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        width: 100%;
+        margin: 15px auto;
+        padding: 18px;
+    }
+
+    /* Ajustar títulos y textos */
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    /* Separar los botones */
+    button {
+        width: 100%;
+        margin-bottom: 10px;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    a {
+        max-width: 100%;
+    }
+
+    /* Ajustar las tarjetas de productos */
+    .card {
+        width: 100%;
+        margin: 12px auto;
+    }
+
+    .card img {
+        max-width: 100%;
+        height: 190px;
+        object-fit: contain;
+    }
+
+    /* Evitar que las tablas se salgan */
+    table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    /* Ajustar formularios */
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    input, select, textarea {
+        max-width: 100%;
+    }
+
+    /* Ajustar el mapa */
+    iframe {
+        display: block;
+        width: 100% !important;
+        max-width: 100%;
+        height: 300px;
+        border: 0;
+    }
+
+    /* Evitar que el pie de página se desborde */
+    footer {
+        width: 100%;
+        padding: 20px 12px;
+        overflow-wrap: break-word;
+    }
+}
