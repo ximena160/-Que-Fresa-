@@ -484,3 +484,47 @@ footer {
         max-width: 100%;
     }
 }
+/* ACOMODAR BOTONES DEL CARRITO Y CONTACTO */
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.acciones .btn-fresa {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    white-space: normal;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 768px) {
+
+    .acciones {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .acciones .btn-fresa {
+        display: flex;
+        width: 100%;
+        min-height: 48px;
+        padding: 12px;
+        margin: 0;
+        text-align: center;
+        white-space: normal;
+    }
+
+    .btn-fresa {
+        max-width: 100%;
+        overflow-wrap: break-word;
+    }
+}
