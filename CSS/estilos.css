@@ -444,3 +444,43 @@ footer {
         overflow-wrap: break-word;
     }
 }
+/* CORREGIR CARRITO EN CELULARES */
+@media (max-width: 768px) {
+
+    /* Separar los productos */
+    aside {
+        margin: 12px 0;
+        padding: 15px;
+        overflow: hidden;
+    }
+
+    /* Evitar que el texto quede debajo de los botones */
+    aside p,
+    aside h3,
+    aside h4 {
+        overflow-wrap: break-word;
+        word-wrap: break-word;
+    }
+
+    /* Acomodar los botones del carrito */
+    aside button {
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+        white-space: normal;
+        height: auto;
+        min-height: 45px;
+    }
+
+    /* Dar espacio a cada producto */
+    aside .card,
+    aside .producto-carrito {
+        margin-bottom: 15px;
+        padding: 12px;
+    }
+
+    /* Evitar que los elementos se encimen */
+    aside * {
+        max-width: 100%;
+    }
+}
