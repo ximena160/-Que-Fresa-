@@ -444,8 +444,6 @@ footer {
         overflow-wrap: break-word;
     }
 }
-/* CORREGIR CARRITO EN CELULARES */
-@media (max-width: 768px) {
 
     /* Separar los productos */
     aside {
@@ -483,25 +481,7 @@ footer {
     aside * {
         max-width: 100%;
     }
-}
-/* ACOMODAR BOTONES DEL CARRITO Y CONTACTO */
-.acciones {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-}
 
-.acciones .btn-fresa {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    white-space: normal;
-    line-height: 1.4;
-    margin: 0;
-}
 
 /* AJUSTES PARA CELULARES */
 @media (max-width: 768px) {
@@ -526,5 +506,81 @@ footer {
     .btn-fresa {
         max-width: 100%;
         overflow-wrap: break-word;
+    }
+}
+
+/* CORRECCIÓN DEL CARRITO */
+.total-linea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 25px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(193, 31, 128, 0.2);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.acciones .btn-fresa {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    text-align: center;
+    margin: 0;
+}
+
+/* BOTÓN DE VER MENÚ CUANDO EL CARRITO ESTÁ VACÍO */
+#lista-carrito a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    max-width: 100%;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+/* AJUSTES PARA CELULARES */
+@media (max-width: 768px) {
+
+    .total-linea {
+        margin-top: 25px;
+        padding: 15px 0;
+        font-size: 18px;
+    }
+
+    .acciones {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        margin-top: 20px;
+    }
+
+    .acciones .btn-fresa {
+        width: 100%;
+        min-height: 52px;
+        padding: 12px 15px;
+        font-size: 16px;
+        white-space: normal;
+        line-height: 1.4;
+    }
+
+    #lista-carrito a {
+        width: 100%;
+        min-height: 48px;
+        padding: 12px;
     }
 }
